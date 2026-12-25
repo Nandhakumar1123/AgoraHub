@@ -36,6 +36,11 @@ The architecture ensures:
 * Efficient data processing
 
 ---
+## Interactive Code Graph
+
+Explore the complete code structure and dependencies of AgoraHub.
+
+[View Interactive Graphify Diagram](https://nandhakumar1123.github.io/AgoraHub/graphify-out/graph.html)
 
 # Use Case Diagram
 
